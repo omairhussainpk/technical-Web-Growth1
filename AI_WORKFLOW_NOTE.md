@@ -1,0 +1,7 @@
+# AI Workflow Note
+
+- **Tools used:** Claude for the live-site and Search Console audit, drafting the page (HTML, CSS, JavaScript), the JSON-LD schema, the dataLayer tracking code, `GROWTH_PLAN.md`, `TRACKING_SPEC.md`, `robots.txt`, `sitemap.xml` and the 90-day report.
+- **Product accuracy, checked by me:** I compared the copy, pricing and positioning with the live homepage and `/pricing`. Claims the product cannot support were removed ("50+ languages", SOC 2 or HIPAA wording, "zero downtime"), and the pricing section states the date the prices were taken.
+- **Technical corrections:** `robots.txt` was rewritten as one shared bot group so the Disallow rules apply to every crawler, and `utm_*` and `gclid` are no longer blocked. The sitemap lists only canonical, indexable URLs with a real `lastmod`. The Calendly link now opens as a popup so the booking confirmation can reach the page, and the meta description, apple-touch-icon and breadcrumb were fixed.
+- **Checks on schema and HTML:** the JSON-LD parses as valid JSON, the FAQ in the schema is identical to the visible FAQ, there are no duplicate IDs, all anchors resolve, and the heading order is H1, H2, H3 with no gaps. For the Netlify deployment I changed the canonical, `og:url`, `robots.txt` and `sitemap.xml` to the deployed domain.
+- **Set up by me:** my own GA4 measurement ID, the Google Search Console verification tag, the Netlify deployment and the repository. Lighthouse and the GA4 events are verified on the deployed URL, not only locally.
